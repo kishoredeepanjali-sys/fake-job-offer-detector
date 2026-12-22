@@ -1,0 +1,16 @@
+{
+  "total_postings": 17880,
+  "fake_postings": 866,
+  "train_size": 14304,
+  "test_size": 3576,
+  "test_fake": 173,
+  "accuracy": 0.9908,
+  "precision": 0.9167,
+  "recall": 0.8902,
+  "f1": 0.9032,
+  "baseline_accuracy": 0.9516,
+  "true_negative": 3389,
+  "false_positive": 14,
+  "false_negative": 19,
+  "true_positive": 154
+}
