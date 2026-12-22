@@ -12,8 +12,8 @@ import streamlit as st
 
 from red_flags import find_red_flags
 
-MODEL_FILE = Path("model/model.pkl")
-METRICS_FILE = Path("model/metrics.json")
+MODEL_FILE = Path(__file__).parent / "model.pkl"
+METRICS_FILE = Path(__file__).parent / "metrics.json"
 
 EXAMPLE_FAKE = ("Data Entry Clerk - Work From Home. Earn up to $5,000 per month from the comfort of your home. "
                 "No experience required. Flexible hours, immediate start. We pay weekly by wire transfer. "
